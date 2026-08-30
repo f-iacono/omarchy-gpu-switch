@@ -31,14 +31,28 @@ integrated GPU.
 ## Install
 
 ```bash
-git clone https://github.com/f-iacono/omarchy-gpu-switch.git ~/.config/omarchy/plugins/azatropix.gpu-router
-chmod +x ~/.config/omarchy/plugins/azatropix.gpu-router/bin/omarchy-gpu-router
-omarchy-shell shell rescanPlugins
-omarchy plugin enable azatropix.gpu-router --section right
+omarchy plugin add https://github.com/f-iacono/omarchy-gpu-switch.git --enable
 ```
+
+`omarchy plugin install` is an alias, so this works too:
+
+```bash
+omarchy plugin install https://github.com/f-iacono/omarchy-gpu-switch.git --enable
+```
+
+Omarchy clones the repository into the correct plugin directory, validates its
+manifest, asks where to place the widget, and enables it. No manual `chmod` or
+shell rescan is required.
 
 Click the GPU icon in the bar, then choose **Aggiungi applicazione**. To return
 an application to the integrated GPU, click **Integrata** next to its name.
+
+## Update and remove
+
+```bash
+omarchy plugin update azatropix.gpu-router
+omarchy plugin remove azatropix.gpu-router
+```
 
 ## How it works
 
