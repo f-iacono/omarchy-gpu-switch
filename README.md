@@ -30,10 +30,8 @@ integrated GPU.
 
 ## Install
 
-Replace `<repository-url>` with the final GitHub URL:
-
 ```bash
-git clone <repository-url> ~/.config/omarchy/plugins/azatropix.gpu-router
+git clone https://github.com/f-iacono/omarchy-gpu-switch.git ~/.config/omarchy/plugins/azatropix.gpu-router
 chmod +x ~/.config/omarchy/plugins/azatropix.gpu-router/bin/omarchy-gpu-router
 omarchy-shell shell rescanPlugins
 omarchy plugin enable azatropix.gpu-router --section right
