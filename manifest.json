@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "azatropix.gpu-router",
+  "name": "GPU Router",
+  "version": "1.0.0",
+  "author": "azatropix",
+  "description": "Assegna la GPU integrata o NVIDIA alle singole applicazioni",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "GPU Router",
+    "description": "Gestisce le eccezioni NVIDIA mantenendo l'integrata come predefinita",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
